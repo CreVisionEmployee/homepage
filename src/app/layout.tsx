@@ -1,17 +1,27 @@
-// src/app/layout.tsx
 import type { Metadata } from "next";
-import { AppRouterCacheProvider } from "@mui/material-nextjs/v14-appRouter";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
+import { Noto_Sans_JP } from "next/font/google";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import ThemeRegistry from "@/theme/ThemeRegistry";
 import "@/app/globals.css";
 
-const SITE_URL = "https://example.com"; 
+const notoSansJp = Noto_Sans_JP({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+  weight: ["400", "500", "700", "800", "900"],
+});
+
+const SITE_URL = "https://example.com";
 
 export const metadata: Metadata = {
   title: {
-    default: "CreVision | エンジニア・クリエイターコミュニティ",
-    template: "%s | CreVision"
+    default: "CreVision | あなたの欲しいが、今そこに。",
+    template: "%s | CreVision",
   },
-  description: "自分のアイデアをサービスに。チームで本気のものづくりに挑戦し、収益化・事業化を目指すコミュニティです。",
+  description:
+    "CreVisionは、エンジニアを中心にアイデアを形にし、実際の事業へつなげるプロダクト開発コミュニティです。",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     url: SITE_URL,
@@ -28,13 +38,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ja">
+    <html lang="ja" className={notoSansJp.variable}>
       <body>
         <AppRouterCacheProvider>
-          {/* Headerコンポーネントがテーマ、リセットCSS、ナビゲーションをすべて一括管理します */}
-          <Header>
+          <ThemeRegistry>
+            <Header />
             {children}
-          </Header>
+            <Footer />
+          </ThemeRegistry>
         </AppRouterCacheProvider>
       </body>
     </html>
