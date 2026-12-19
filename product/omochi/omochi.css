@@ -1,0 +1,42 @@
+*{box-sizing:border-box}body{margin:0;background:#fffaf2;color:#3d2f2f;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:"Hiragino Maru Gothic ProN","Hiragino Maru Gothic Pro","Yu Gothic",sans-serif;line-height:1.4}
+a{color:#c7517c}.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:#fffaf2;border-bottom:2px dotted #f0c3d0;position:sticky;top:0;z-index:10}
+.header-in{display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#3d2f2f;font-weight:700;font-size:20px}
+.logo img{width:40px;height:40px;border-radius:11px;object-fit:cover}
+nav.main{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav.main a{text-decoration:none;color:#3d2f2f;font-size:15px}
+nav.main a:hover{color:#c7517c}.invite-btn{background:#e97ea0;color:#fff!important;padding:6px 18px;border-radius:999px;font-weight:700}
+.burger{display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:3px;background:#3d2f2f;margin:5px 0;border-radius:2px}
+.mobile-menu{display:none;position:fixed;inset:0;background:#fffaf2;z-index:20;padding:24px}
+.mobile-menu.open{display:block}.mobile-menu nav{display:flex;flex-direction:column;gap:8px;margin-top:40px}
+.mobile-menu nav a{font-size:22px;text-decoration:none;color:#3d2f2f;padding:10px 4px;border-bottom:2px dotted #f0c3d0}
+.mobile-menu .close{position:absolute;top:16px;right:20px;font-size:32px;background:none;border:0;cursor:pointer;color:#3d2f2f}
+main{padding:36px 0 64px}.hero{text-align:left;padding:24px 0 8px}
+.hero img.icon{width:180px;height:180px;border-radius:44px;object-fit:cover;border:6px solid #fff;box-shadow:0 6px 24px rgba(217,106,139,.25)}
+h1{font-size:38px;margin:18px 0 10px}h2{font-size:26px;margin:44px 0 14px}h3{font-size:19px;margin:26px 0 8px}
+.lead{font-size:17px}.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.badge{background:#fdeef3;border:1.5px solid #f0c3d0;border-radius:999px;padding:3px 14px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.btn{display:inline-block;background:#e97ea0;color:#fff;text-decoration:none;font-weight:700;padding:12px 28px;border-radius:999px}
+.btn.sub{background:#fff;color:#c7517c;border:2px solid #e97ea0}
+.scallop{height:16px;margin:36px 0;background:radial-gradient(circle at 10px -4px,transparent 12px,#f6cfdb 13px);background-size:24px 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:18px 0}
+.card{background:#fff;border:2px solid #f6dde6;border-radius:20px;padding:18px 20px}
+.card h3{margin-top:0}.steps{counter-reset:st;padding:0;list-style:none}
+.steps li{background:#fff;border:2px solid #f6dde6;border-radius:20px;padding:16px 20px 16px 64px;margin:12px 0;position:relative}
+.steps li::before{counter-increment:st;content:counter(st);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:#e97ea0;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps .ttl{font-weight:700;font-size:17px}
+code,.cmd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#fdeef3;border:1px solid #f0c3d0;border-radius:8px;padding:1px 8px;font-size:.92em;white-space:nowrap}
+.cmdrow{background:#fff;border:2px solid #f6dde6;border-radius:16px;padding:14px 18px;margin:10px 0}
+.cmdrow .name{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-size:16px}
+.tag{display:inline-block;background:#fdf3e3;border:1px solid #ecd9ae;border-radius:999px;padding:0 10px;font-size:12.5px;margin-left:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.flow .f{background:#fff;border:2px solid #f0c3d0;border-radius:999px;padding:6px 18px;font-weight:700}
+.flow .arr{color:#e97ea0;font-weight:700}
+.faq{background:#fff;border:2px solid #f6dde6;border-radius:20px;padding:16px 22px;margin:12px 0}
+.faq .q{font-weight:700}.note{background:#fdf6ec;border:2px dotted #ecd9ae;border-radius:16px;padding:14px 20px;margin:18px 0}
+footer{border-top:2px dotted #f0c3d0;padding:28px 0 40px;font-size:14px}
+footer nav{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}
+@media(max-width:768px){nav.main{display:none}.burger{display:block}h1{font-size:30px}.hero img.icon{width:140px;height:140px}}

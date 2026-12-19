@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コマンド詳細 | omochi bot</title>
+<link rel="stylesheet" href="../omochi.css">
+</head>
+<body>
+<header><div class="wrap header-in">
+<a class="logo" href="../"><img src="../../../assets/omochi-icon.jpg" alt="omochi botのアイコン">omochi bot</a>
+<nav class="main"><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../">CreVisionへ戻る</a><a class="invite-btn" href="https://discord.com/oauth2/authorize?client_id=1444640844467404962" target="_blank" rel="noopener">招待する</a></nav>
+<button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+<button class="close" type="button" aria-label="メニューを閉じる">×</button>
+<nav><a href="../">omochi bot トップ</a><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../">CreVisionへ戻る</a></nav>
+</div>
+<main><div class="wrap">
+
+<h1>全コマンド一覧</h1>
+<p class="lead">引数の <code>[]</code> は任意です。経済コマンドは国家が登録されたサーバー内での実行が条件で、DMでは使えません。所持金・口座はユーザー共通（サーバー横断）です。</p>
+<h2>経済・国家（19件）</h2>
+<div class="cmdrow"><span class="name">/work</span><span class="tag">クールダウン1時間</span><p>1時間ごとに仕事をして10,000〜12,000G獲得。所得税が引かれて国庫へ入ります。国家登録サーバー必須です。</p></div>
+<div class="cmdrow"><span class="name">/omikuzi</span><span class="tag">1日1回</span><p>おみくじを引けます。運勢でその日の /work 報酬が+20%〜-5%変わります。国家は不要です。</p></div>
+<div class="cmdrow"><span class="name">/account nation [server_id]</span><p>国家の口座（国庫・建物・税率など）を表示します。</p></div>
+<div class="cmdrow"><span class="name">/account user [user_id]</span><p>ユーザーの口座（所持金・預金・借入など）を表示します。</p></div>
+<div class="cmdrow"><span class="name">/bank action amount</span><p>銀行への預け入れ・引き出し。actionは入金／出金。預金には毎日0時（JST）に利息がつきます。</p></div>
+<div class="cmdrow"><span class="name">/loan borrow amount</span><span class="tag">上限100,000G</span><p>銀行から借入します。日利1%、期限7日、借入は1件のみです。</p></div>
+<div class="cmdrow"><span class="name">/loan repay amount</span><p>借入を返済します（利息優先）。期限超過時は /work 報酬の50%が自動返済に充てられます。</p></div>
+<div class="cmdrow"><span class="name">/loan status</span><p>借入状況を確認します。</p></div>
+<div class="cmdrow"><span class="name">/stock list</span><p>全国家の株価一覧を表示します（ページ送り）。</p></div>
+<div class="cmdrow"><span class="name">/stock market</span><span class="tag">取引7:00〜22:00 JST</span><p>自国の株価・配当率・取引時間を確認します。</p></div>
+<div class="cmdrow"><span class="name">/stock holdings [user_id]</span><p>保有株の一覧を表示します。</p></div>
+<div class="cmdrow"><span class="name">/stock graph [server_id] [type]</span><p>株価推移グラフを表示します。</p></div>
+<div class="cmdrow"><span class="name">/stock buy shares [server_id]</span><p>株を購入します。代金は国庫へ入ります。他の国家の株も買えます。</p></div>
+<div class="cmdrow"><span class="name">/stock sell shares [server_id]</span><p>株を売却します。利益には株式税がかかります。</p></div>
+<div class="cmdrow"><span class="name">/stock dividend rate</span><span class="tag">サーバー管理権限</span><p>配当率を設定します（0.01〜0.50%/日）。配当は毎日0時（JST）に支払われます。</p></div>
+<div class="cmdrow"><span class="name">/tax item rate</span><span class="tag">サーバー管理権限</span><p>税率を設定します。所得税・株式税・ギャンブル税・銀行手数料の各1〜20%（既定10%）。</p></div>
+<div class="cmdrow"><span class="name">/build building</span><span class="tag">サーバー管理権限</span><p>国庫で建物を建設・アップグレードします（Lv5まで）。国立市場=/work報酬+10%/Lv、国立銀行=預金利息+20%/Lv、国立カジノ=ギャンブル配当+5%/Lv、国立証券取引所=配当+10%/Lv。</p></div>
+<div class="cmdrow"><span class="name">/ranking type [start]</span><p>ランキングを表示します。typeは国家／ユーザー／ポーカー／サバイバル。</p></div>
+<div class="cmdrow"><span class="name">/invite</span><p>友達招待ボーナス用の自分の招待コードを表示します。招待された側がbot導入1週間以内にコードをDMすると、双方の国家・招待者にボーナスが入ります。</p></div>
+<h2>ゲーム（7件）</h2>
+<p>賭け金は全て10〜50,000G、国家登録サーバー必須です。配当の利益にはギャンブル税がかかり、国立カジノで配当がアップします。</p>
+<div class="cmdrow"><span class="name">/coinflip side amount</span><span class="tag">クールダウン3秒</span><p>表／裏を当てると1.9倍。</p></div>
+<div class="cmdrow"><span class="name">/dice bet amount</span><span class="tag">クールダウン3秒</span><p>低・高は2.28倍、ぴったり7は5.7倍。</p></div>
+<div class="cmdrow"><span class="name">/slots amount</span><span class="tag">クールダウン3秒</span><p>3つ揃いで最大150倍。</p></div>
+<div class="cmdrow"><span class="name">/blackjack amount</span><p>ブラックジャック（ボタン操作）。</p></div>
+<div class="cmdrow"><span class="name">/highlow amount</span><p>次の数字が大きい／小さいを当てるハイ＆ロー（ボタン操作、倍率は現在の数字で変動）。</p></div>
+<div class="cmdrow"><span class="name">/poker amount</span><p>NPC3人とテキサスホールデム。チップ100枚、順位で配当（1位2倍／2位1.5倍／3位等倍／4位没収）。レーティング制でNPCの強さが変わります。</p></div>
+<div class="cmdrow"><span class="name">/survival</span><p>サバイバルゲーム。食べ物を選んで生き延び、自己ベスト日数がランキングに残ります。お金は絡みません。</p></div>
+<h2>その他（3件）</h2>
+<div class="cmdrow"><span class="name">/help</span><p>コマンドと使い方を表示します。</p></div>
+<div class="cmdrow"><span class="name">/report type</span><p>ユーザー報告／サーバー報告／バグ報告／機能提案を送れます（モーダル入力）。</p></div>
+<div class="cmdrow"><span class="name">/ping</span><p>応答速度を確認します。</p></div>
+<div class="scallop"></div>
+<h2>コマンドなしで起きること</h2>
+<p>サーバーで3文字以上発言すると国庫に50〜80G入ります（同一ユーザー60秒に1回）。株価は15分ごとに変動し、国庫からは運営費（オンライン人数×100G）が毎時引かれます。</p>
+<div class="scallop"></div><h2>さっそく招待してみよう</h2>
+<p>初期設定のコマンドはありません。招待するだけで国家が自動登録されます。</p>
+<div class="btns"><a class="btn" href="https://discord.com/oauth2/authorize?client_id=1444640844467404962" target="_blank" rel="noopener">サーバーに招待する</a>
+<a class="btn sub" href="https://discord.gg/45zxpcGfJn" target="_blank" rel="noopener">Discordサーバーに参加する</a></div>
+
+</div></main>
+<footer><div class="wrap">
+<a class="logo" href="../"><img src="../../../assets/omochi-icon.jpg" alt="">omochi bot</a>
+<nav><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../privacy/omochi/">プライバシーポリシー</a><a href="../../../terms/omochi/">利用規約</a><a href="../../../">CreVision</a></nav>
+<p>© 2026 CreVision. All rights reserved.</p>
+</div></footer>
+<script src="../../../main.js"></script>
+</body>
+</html>

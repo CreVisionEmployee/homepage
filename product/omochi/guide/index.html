@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方 | omochi bot</title>
+<link rel="stylesheet" href="../omochi.css">
+</head>
+<body>
+<header><div class="wrap header-in">
+<a class="logo" href="../"><img src="../../../assets/omochi-icon.jpg" alt="omochi botのアイコン">omochi bot</a>
+<nav class="main"><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../">CreVisionへ戻る</a><a class="invite-btn" href="https://discord.com/oauth2/authorize?client_id=1444640844467404962" target="_blank" rel="noopener">招待する</a></nav>
+<button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+<button class="close" type="button" aria-label="メニューを閉じる">×</button>
+<nav><a href="../">omochi bot トップ</a><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../">CreVisionへ戻る</a></nav>
+</div>
+<main><div class="wrap">
+
+<h1>招待して、稼いで、国を育てる流れ</h1>
+<p class="lead">管理者向けとメンバー向けに分けて説明します。まずは <a href="#admin">管理者向け</a> ／ <a href="#member">メンバー向け</a> ／ <a href="#auto">自動で起きること</a> ／ <a href="#day">1日の流れ</a> からどうぞ。</p>
+<h2 id="admin">管理者向け</h2>
+<ol class="steps">
+<li><span class="ttl">招待する</span><br>招待リンクからbotを入れると、国家が自動登録されてウェルカムメッセージが届きます。初期設定コマンドはありません。</li>
+<li><span class="ttl">税率と配当率を調整する（任意）</span><br><code>/tax</code> で税率（所得税・株式税・ギャンブル税・銀行手数料、各1〜20%、既定10%）、<code>/stock dividend</code> で配当率（0.01〜0.50%/日）を調整できます。どちらもサーバー管理権限が必要です。</li>
+<li><span class="ttl">メンバーに最初の2つを案内する</span><br><code>/omikuzi</code> と <code>/work</code>、そして「発言すると国庫にお金が入る」ことを伝えましょう。</li>
+<li><span class="ttl">建物を建てる</span><br>国庫が貯まったら <code>/build</code> で建物を建設・アップグレード（Lv5まで）。サーバー管理権限が必要です。</li>
+<li><span class="ttl">様子を見て微調整する</span><br><code>/account nation</code> で国庫や税率を確認し、<code>/ranking</code> で他の国家と比べながら税率や配当率を調整していきましょう。</li>
+</ol>
+<div class="cards">
+<div class="card"><h3>国立市場</h3><p><code>/work</code> 報酬+10%/Lv</p></div>
+<div class="card"><h3>国立銀行</h3><p>預金利息+20%/Lv</p></div>
+<div class="card"><h3>国立カジノ</h3><p>ギャンブル配当+5%/Lv</p></div>
+<div class="card"><h3>国立証券取引所</h3><p>配当+10%/Lv</p></div>
+</div>
+<h2 id="member">メンバー向け</h2>
+<ol class="steps">
+<li><span class="ttl">おみくじを引く</span><br><code>/omikuzi</code> で今日の運勢をチェック。運勢によってその日の <code>/work</code> 報酬が+20%〜-5%変わります。</li>
+<li><span class="ttl">仕事で稼ぐ</span><br><code>/work</code> で1時間ごとに10,000〜12,000G。所得税が引かれて国庫にも入ります。普段の発言（3文字以上）でも国庫に50〜80G入ります。</li>
+<li><span class="ttl">残高と国を確認する</span><br><code>/account user</code> で自分の所持金・預金・借入、<code>/account nation</code> で国庫・建物・税率を確認できます。所持金はサーバーをまたいで共通です。</li>
+<li><span class="ttl">増やす・遊ぶ</span><br><code>/bank</code> に預けて利息をもらう、<code>/stock buy</code> で株を買って配当をもらう、ゲームで増やす（減ることもあります）。</li>
+<li><span class="ttl">ランキングと招待</span><br><code>/ranking</code> で順位確認。<code>/invite</code> の招待コードを他のサーバーへ広めると、双方にボーナスが入ります。</li>
+</ol>
+<h2 id="auto">自動で起きること</h2>
+<div class="cards">
+<div class="card"><h3>発言報酬</h3><p>3文字以上の発言で国庫に50〜80G（同一ユーザー60秒に1回）。</p></div>
+<div class="card"><h3>株価の変動</h3><p>株価は国庫連動＋自然変動で15分ごとに動きます。</p></div>
+<div class="card"><h3>運営費</h3><p>国庫から運営費（オンライン人数×100G）が毎時引かれます。</p></div>
+</div>
+<h2 id="day">1日の流れ</h2>
+<div class="cards">
+<div class="card"><h3>0:00（JST）</h3><p>預金利息と株式配当が支払われます。</p></div>
+<div class="card"><h3>7:00〜22:00（JST）</h3><p>株の取引時間です。</p></div>
+<div class="card"><h3>1時間ごと</h3><p><code>/work</code> で稼げます。おみくじは1日1回です。</p></div>
+<div class="card"><h3>いつでも</h3><p>発言、銀行、ゲーム、ランキング確認ができます。</p></div>
+</div>
+<p class="note">借金の注意：借入は上限100,000G、日利1%、期限7日です。期限を過ぎると <code>/work</code> 報酬の50%が自動で返済に充てられます。</p>
+<div class="scallop"></div><h2>さっそく招待してみよう</h2>
+<p>初期設定のコマンドはありません。招待するだけで国家が自動登録されます。</p>
+<div class="btns"><a class="btn" href="https://discord.com/oauth2/authorize?client_id=1444640844467404962" target="_blank" rel="noopener">サーバーに招待する</a>
+<a class="btn sub" href="https://discord.gg/45zxpcGfJn" target="_blank" rel="noopener">Discordサーバーに参加する</a></div>
+
+</div></main>
+<footer><div class="wrap">
+<a class="logo" href="../"><img src="../../../assets/omochi-icon.jpg" alt="">omochi bot</a>
+<nav><a href="../about/">About</a><a href="../guide/">使い方</a><a href="../commands/">コマンド詳細</a><a href="../faq/">FAQ</a><a href="../../../privacy/omochi/">プライバシーポリシー</a><a href="../../../terms/omochi/">利用規約</a><a href="../../../">CreVision</a></nav>
+<p>© 2026 CreVision. All rights reserved.</p>
+</div></footer>
+<script src="../../../main.js"></script>
+</body>
+</html>
