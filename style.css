@@ -93,3 +93,6 @@ footer nav a:hover{color:var(--accent)}
  .row{gap:18px;padding:26px 4px;flex-wrap:wrap}
  .copy{margin-left:0;width:100%}
 }
+@media(min-width:761px) and (max-width:1200px){
+ .hero{padding-right:64px}
+}
